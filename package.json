@@ -1,0 +1,8 @@
+{
+  "name": "devsync",
+  "private": true,
+  "workspaces": [
+    "devSync-Frontend",
+    "devSync-Backend"
+  ]
+}

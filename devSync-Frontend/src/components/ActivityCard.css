@@ -1,0 +1,14 @@
+.activityCard{
+    display: flex;
+    flex-direction: column;   
+    background-color: rgb(37, 36, 36);
+    color: white;
+}
+
+.activityCard title{
+    font-size: 15px;
+}
+
+.activityCard p{
+    color: azure;
+}

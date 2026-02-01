@@ -1,0 +1,41 @@
+.table-dashboard{
+    width: 100%;
+    background-color: rgb(37, 36, 36);
+    /* border: 2px solid blue; */
+}
+
+.table-dashboard h2{
+    border: 2px solid white;
+    padding: 20px;
+}
+.table-dashboard table{
+    width: 100%;
+    border: 2px solid white;
+}
+
+thead{
+    height: 60px;
+    margin: 10px;
+    padding: 10px;
+ 
+}
+
+
+.bordered-table th,
+.bordered-table td{
+    border: 2px solid white;
+}
+
+tbody tr{
+    height: 40px;
+    gap: 20px;
+}
+
+#project-btn{
+    background-color: rgb(37, 36, 36);
+    border: none;
+    margin: 5px;
+    padding: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}

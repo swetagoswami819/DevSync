@@ -1,0 +1,13 @@
+.search{
+    width: 200px;
+    margin: 0px;
+    /* border: 2px solid red; */
+}
+
+.search input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    font-weight: 12px;
+    border: 1px solid #ccc;
+}

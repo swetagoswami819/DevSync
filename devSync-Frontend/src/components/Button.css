@@ -1,0 +1,26 @@
+button {
+  border-radius: 6px;
+  padding: 5px 5px;
+}
+
+
+/* Variants */
+.primary {
+  background-color: green;
+  color: white;
+}
+
+.secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.danger {
+  background-color: #dc2626;
+  color: white;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

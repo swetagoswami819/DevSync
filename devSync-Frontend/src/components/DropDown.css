@@ -1,0 +1,49 @@
+
+.dropdown {
+  position: relative;
+  width: 200px;
+}
+
+.dropdown-btn {
+
+  width: 100%;
+  padding: 10px;
+  margin-left: 20px;
+  background-color: lightgray;
+  color: black;
+  font-weight: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.dropdown-list{
+position: absolute;
+  top: 110%;
+  width: 100%;
+  margin-left: 20px;
+  background-color: rgb(37, 36, 36);
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+.dropdown-list li{
+  color :white;
+  list-style: none;
+  border: 2px solid white;
+  gap: 2px;
+  border-radius: 10px;
+}
+
+
+
+.iconImg{
+    width: 15px;
+    height: 12px;
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+
+

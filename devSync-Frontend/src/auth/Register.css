@@ -1,0 +1,22 @@
+.register-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-page h1{
+    color :indigo;
+}
+.register-container{
+    display: flex;
+    flex-direction: column;
+    
+    background-color: indigo;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    gap: 20px;
+
+}
+

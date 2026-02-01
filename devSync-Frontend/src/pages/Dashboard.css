@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.dashboard{
+    display: flex;
+    width: 100em;
+    height: 100vh;
+
+    /* border: 5px solid green; */
+}
+#app-name{
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1rem;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    width: 322px;
+    height: 100vh;
+    flex-shrink: 0;
+    background-color: rgb(77, 75, 75);
+    border: 3px solid black;
+
+    
+}
+.sidebar h2{
+    width: 322px;
+    height: 60px;
+    color: black;
+    border-bottom: 3px solid black;
+    padding: 1rem;
+}
+
+.sidebar li{
+    display: flex;
+    list-style: none;
+    margin: 1.5rem 0;  
+    color: black;
+    font-size: 25px;
+    gap: 90px;
+    
+    box-shadow: lightgray 0px 4px 6px 0px;
+}
+
+.sidebar button{
+    background-color: rgb(77, 75, 75);
+    width: 322px;
+    border: none;
+    outline: none;
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+
+
+}
+
+.main-dashboard{
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 322px);
+    height: 100vh;
+    background-color: #f5f5f5;
+    
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(77, 75, 75);
+    height: 60px;
+    border: 3px solid black;
+    padding-right: 100px;
+}
+
+#profile-btn{
+  width: 220px;
+  padding: 10px;
+  margin-left: 20px;
+  background-color: lightgray;
+  color: black;
+  font-weight: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+#profile-btn img{
+    width: 15px;
+    height: 15px;
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+
+}
+
+.main-content{
+    padding: 1rem;
+    flex-grow: 1;
+    border-bottom: 3px solid black;
+    background-color: gray;
+}
+
+
